@@ -1,0 +1,2 @@
+# Contributing
+Contributions and negative findings are welcome. Open an issue describing the hypothesis, data-generating process, assumptions, seed, evaluation criteria and limitations. Separate exploratory tuning from independent confirmation. Include reproducible code and tests. Do not submit private market data, credentials, proprietary strategy code or personal information. Disclose AI assistance and verify generated claims. Do not present research outputs as trading advice.
