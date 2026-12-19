@@ -11,3 +11,6 @@ Install dependencies with `pip install -r requirements.txt`. Run the baseline ex
 
 ## Limitations
 Shared bootstrap/sign draws make binomial intervals conditional, not simultaneous. Small-sample HAC inference is not validated. Independent review is pending. See ROADMAP.md and CONTRIBUTING.md. This is an early research release candidate, not evidence of profitability.
+
+## Archived results and verification status
+The committed rejection_counts.csv files contain archived exploratory counts. The committed results.csv files add pointwise 95% Wilson intervals to those counts; the simulation scripts instead calculate exact Clopper–Pearson intervals. These are distinct artifacts. Exact reproduction of the archived counts from the published scripts has not been independently verified. Run simulations in a separate working copy to avoid overwriting archived results. The integrity tests check archived table consistency, not statistical validity or reproduction. No method has been approved.
